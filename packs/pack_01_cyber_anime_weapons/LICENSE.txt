@@ -1,0 +1,19 @@
+COMMERCIAL ASSET LICENSE (ROBLOX & GAME DEVELOPMENT)
+====================================================
+
+Grant of License:
+Upon purchase or authorized download, you are granted a non-exclusive, worldwide,
+perpetual, royalty-free license to use, modify, recolor, rig, and script these
+3D models (.fbx, .glb, .blend) and their baked PBR textures (.png) inside unlimited
+personal and commercial games, Roblox experiences, UGC items, and rendered media.
+
+Restrictions:
+1. You MAY NOT resell, redistribute, sublicense, or give away the raw 3D models,
+   source .blend files, or textures as standalone assets or inside competing asset packs.
+2. You MAY NOT claim original authorship of the unmodified 3D meshes.
+
+Technical Notes:
+- All meshes are single-material UV-mapped low-poly assets verified in Roblox Studio.
+- Both .glb and .fbx include embedded PBR maps (Albedo, Metallic, Roughness).
+- Separate 1024x1024 PNG textures (including optional _emissive.png) are included
+  inside each model folder for custom SurfaceAppearance or MaterialVariant setups.
